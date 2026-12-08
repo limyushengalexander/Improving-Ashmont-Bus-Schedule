@@ -1,0 +1,44 @@
+{
+  "dataset_c_sha256": "0a655f886b1cf296c33e32815c7da664e02c3384ae0f3d5a12c9ac9b0689a039",
+  "training_dates": [
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-19",
+    "2026-10-23"
+  ],
+  "heldout_dates": [
+    "2026-10-26",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+  ],
+  "excluded_dates": [
+    "2026-10-01",
+    "2026-10-07",
+    "2026-10-16",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-27"
+  ],
+  "training_observations": 410,
+  "heldout_observations": 164,
+  "excluded_scheduled": 287,
+  "csv_sha256": {
+    "approach_a_candidate_boxes.csv": "1381cb5077d1eda6c645aaaaba218cd3bb50e133dd440c1500e39db874f9e09f",
+    "excluded_incomplete_days.csv": "fbcd5ec3f0b690f3fa66cdbb538d122f33d7806a4fab0b3d68310414b7be4349",
+    "heldout_arrivals.csv": "a0671b5cdc90bc051a20e4ac0ea15338475b6f806d606265e769cf70b9ea6104",
+    "heldout_daily_route_statistics.csv": "5b8b9de6b5899812434236f3a4d5cded846dfdbbe4348c1ae378a46b0ecd3047",
+    "historical_heldout_scenarios.csv": "e61a5f4743e8b75e31c78e362a83dd82bed650642c95d4502f86fe48292eda70",
+    "historical_training_scenarios.csv": "3a554dd4a8fa2a26b298cc3b08ba7b81c04824bf5ec633b9b2102689a7f9a476",
+    "training_arrivals.csv": "203a355561b4d264cc83c0cfd991c0d51086501ae29e41d898aa36db1dafa14e",
+    "training_daily_route_statistics.csv": "386350133e6bcac3584ca0aac5f7d67aba1b0f87db655e821956e7c8ceb5c97c",
+    "training_route_statistics.csv": "c0c6fd0230655c69857a567fef9caf6be37699e84dec2fe05058aed5c3df8864"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "heldout_dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+  ],
+  "complete_test_dates": [
+    "2026-10-26",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+  ],
+  "imputed_heldout": [
+    "2026-10-27",
+    "23",
+    "18:19:00",
+    "18:49:38",
+    1838,
+    "origin_only_completion_unconfirmed"
+  ],
+  "verified_main_timetables": {
+    "published": {
+      "test4": {
+        "count": 164,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 15.620833333333334,
+        "worst_daily_min": 16.323170731707318,
+        "max_individual_sec": 1866
+      },
+      "test5": {
+        "count": 205,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 15.648455284552846,
+        "worst_daily_min": 16.323170731707318,
+        "max_individual_sec": 1866
+      }
+    },
+    "scope_a": {
+      "test4": {
+        "count": 164,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 16.108638211382114,
+        "worst_daily_min": 17.46951219512195,
+        "max_individual_sec": 1925
+      },
+      "test5": {
+        "count": 205,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 16.32162601626016,
+        "worst_daily_min": 17.46951219512195,
+        "max_individual_sec": 1925
+      }
+    },
+    "original_P95": {
+      "test4": {
+        "count": 164,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 15.779369918699187,
+        "worst_daily_min": 16.713414634146343,
+        "max_individual_sec": 1965
+      },
+      "test5": {
+        "count": 205,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 15.57040650406504,
+        "worst_daily_min": 16.713414634146343,
+        "max_individual_sec": 1965
+      }
+    },
+    "original_historical": {
+      "test4": {
+        "count": 164,
+        "worst_days": [
+          "2026-10-29"
+        ],
+        "mean_min": 15.645223577235772,
+        "worst_daily_min": 16.54227642276423,
+        "max_individual_sec": 1969
+      },
+      "test5": {
+        "count": 205,
+        "worst_days": [
+          "2026-10-29"
+        ],
+        "mean_min": 15.692357723577235,
+        "worst_daily_min": 16.54227642276423,
+        "max_individual_sec": 1969
+      }
+    },
+    "expanded_P95": {
+      "test4": {
+        "count": 164,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 15.779369918699187,
+        "worst_daily_min": 16.713414634146343,
+        "max_individual_sec": 1965
+      },
+      "test5": {
+        "count": 205,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 15.57040650406504,
+        "worst_daily_min": 16.713414634146343,
+        "max_individual_sec": 1965
+      }
+    },
+    "expanded_historical": {
+      "test4": {
+        "count": 164,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 14.95010162601626,
+        "worst_daily_min": 16.103658536585368,
+        "max_individual_sec": 1969
+      },
+      "test5": {
+        "count": 205,
+        "worst_days": [
+          "2026-10-26"
+        ],
+        "mean_min": 14.897235772357723,
+        "worst_daily_min": 16.103658536585368,
+        "max_individual_sec": 1969
+      }
+    }
+  },
+  "common_p95_scenarios_per_timetable": 361,
+  "checks_passed": true
+}

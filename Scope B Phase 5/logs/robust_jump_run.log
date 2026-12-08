@@ -1,0 +1,402 @@
+﻿Running HiGHS 1.15.1 (git hash: 04024d701f): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Using BLAS: libblastrampoline 
+MIP has 351 rows; 334 cols; 1336 nonzeros; 43 integer variables (43 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+03]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 8e+02]
+Presolving model
+106 rows, 91 cols, 567 nonzeros 0s
+81 rows, 86 cols, 405 nonzeros 0s
+70 rows, 85 cols, 336 nonzeros 0s
+Presolve reductions: rows 70(-281); columns 85(-249); nonzeros 336(-1000) 
+
+Solving MIP model with:
+   70 rows
+   85 cols (39 binary, 0 integer, 0 implied int., 46 continuous, 0 domain fixed)
+   336 nonzeros
+   Thread count 1 (of 14 threads). Using 1 max workers. Parallel search off
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            32760              Large        0      0      0         0     0.1s
+ R       0       0         0   0.00%   30522.857143    30900              1.22%        0      0      0        30     0.1s
+
+69.2% inactive integer columns, restarting
+Model after restart has 22 rows, 21 cols (10 bin., 0 int., 0 impl., 11 cont., 0 dom.fix.), and 72 nonzeros
+
+         0       0         0   0.00%   30522.857143    30900              1.22%        0      0      0        30     0.1s
+         0       0         0   0.00%   30522.857143    30900              1.22%        0      0      0        30     0.1s
+ T       0       0         0 100.00%   30522.857143    30660              0.45%       13      1      0        31     0.1s
+         1       0         1 100.00%   30660           30660              0.00%       13      1      0        31     0.1s
+
+Solving report
+  Status            Optimal
+  Primal bound      30660
+  Dual bound        30660
+  Gap               0%
+  P-D integral      0.00594332534362
+  Solution status   feasible
+                    30660 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.10
+                    0.03 (Presolve)
+                    0.06 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     31
+                    0 (strong br.)
+                    1 (separation)
+                    0 (heuristics)
+(experiment = "nominal", scenarios = 1, formulation = "scenario_epigraph", shared_readiness_assignment_blocks = 38, variables = 334, constraints = 351, solver = "HiGHS", julia_version = "1.13.0", jump_version = "1.31.2", highs_jl_version = "1.25.4", termination_status = "OPTIMAL", primal_status = "FEASIBLE_POINT", objective_total_sec = 30660.0, objective_mean_min = 12.463414634146341, objective_bound_total_sec = 30660.0, objective_bound_mean_min = 12.463414634146341, relative_gap = 0.0, absolute_gap_total_sec = 0.0, build_sec = 1.5982992, solver_sec = 0.10099601745605469, elapsed_sec = 3.9000618, replay_worst_total_sec = 30660, solver_shifts_min = "-2;0;-2;-1;2;0")
+Running HiGHS 1.15.1 (git hash: 04024d701f): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Using BLAS: libblastrampoline 
+MIP has 3848 rows; 3457 cols; 13856 nonzeros; 43 integer variables (43 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+03]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 8e+02]
+Presolving model
+1031 rows, 642 cols, 5817 nonzeros 0s
+696 rows, 636 cols, 3293 nonzeros 0s
+680 rows, 620 cols, 3221 nonzeros 0s
+Presolve reductions: rows 680(-3168); columns 620(-2837); nonzeros 3221(-10635) 
+
+Solving MIP model with:
+   680 rows
+   620 cols (42 binary, 0 integer, 4 implied int., 574 continuous, 0 domain fixed)
+   3221 nonzeros
+   Thread count 1 (of 14 threads). Using 1 max workers. Parallel search off
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   11664           inf                  inf        0      0      0         0     0.1s
+ R       0       0         0   0.00%   38415.905724    38503              0.23%        0      0      0       301     0.2s
+
+81.0% inactive integer columns, restarting
+Model after restart has 26 rows, 20 cols (6 bin., 0 int., 1 impl., 13 cont., 0 dom.fix.), and 90 nonzeros
+
+         0       0         0   0.00%   38415.905724    38503              0.23%        0      0      0       301     0.2s
+         0       0         0   0.00%   38415.905724    38503              0.23%        0      0      0       301     0.2s
+
+50.0% inactive integer columns, restarting
+Model after restart has 7 rows, 5 cols (3 bin., 0 int., 1 impl., 1 cont., 0 dom.fix.), and 26 nonzeros
+
+         0       0         0   0.00%   38440.518519    38503              0.16%        0      0      0       308     0.3s
+         0       0         0   0.00%   38440.518519    38503              0.16%        0      0      0       308     0.3s
+         1       0         1 100.00%   38503           38503              0.00%        5      1      0       309     0.3s
+
+Solving report
+  Status            Optimal
+  Primal bound      38503
+  Dual bound        38503
+  Gap               0%
+  P-D integral      0.000260515072408
+  Solution status   feasible
+                    38503 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.32
+                    0.11 (Presolve)
+                        MIP    time [calls] = 0.11 [1]
+                        subMIP time [calls] = 0.00 [2]
+                    0.21 (Solve)
+                        MIP    time [calls] = 0.11 [1]
+                        subMIP time [calls] = 0.10 [2]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [2]
+  Max sub-MIP depth 2
+  Nodes             1
+  Repair LPs        0
+  LP iterations     309
+                    0 (strong br.)
+                    6 (separation)
+                    2 (heuristics)
+(experiment = "historical", scenarios = 11, formulation = "scenario_epigraph", shared_readiness_assignment_blocks = 437, variables = 3457, constraints = 3848, solver = "HiGHS", julia_version = "1.13.0", jump_version = "1.31.2", highs_jl_version = "1.25.4", termination_status = "OPTIMAL", primal_status = "FEASIBLE_POINT", objective_total_sec = 38503.0, objective_mean_min = 15.651626016260163, objective_bound_total_sec = 38503.0, objective_bound_mean_min = 15.651626016260163, relative_gap = 0.0, absolute_gap_total_sec = 0.0, build_sec = 0.0306246, solver_sec = 0.32479119300842285, elapsed_sec = 0.419035, replay_worst_total_sec = 38503, solver_shifts_min = "-1;2;0;-2;-2;-1")
+Running HiGHS 1.15.1 (git hash: 04024d701f): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Using BLAS: libblastrampoline 
+MIP has 1583 rows; 1419 cols; 7770 nonzeros; 43 integer variables (43 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+03]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 8e+02]
+Presolving model
+446 rows, 284 cols, 3630 nonzeros 0s
+341 rows, 277 cols, 2762 nonzeros 0s
+294 rows, 266 cols, 2436 nonzeros 0s
+Presolve reductions: rows 294(-1289); columns 266(-1153); nonzeros 2436(-5334) 
+
+Solving MIP model with:
+   294 rows
+   266 cols (38 binary, 0 integer, 0 implied int., 228 continuous, 0 domain fixed)
+   2436 nonzeros
+   Thread count 1 (of 14 threads). Using 1 max workers. Parallel search off
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   25980           inf                  inf        0      0      0         0     0.1s
+ R       0       0         0   0.00%   36034.259515    39180              8.03%        0      0      0       211     0.1s
+ C       0       0         0   0.00%   36237.639318    38340              5.48%      279      9      0       328     0.2s
+ L       0       0         0   0.00%   36296.915429    37620              3.52%      666     22      0       488     1.0s
+ L       0       0         0   0.00%   36296.915429    37620              3.52%      666     22      0      4747     2.0s
+       107       3        50  93.07%   36468.949418    37620              3.06%     1029     35    540     42781     7.0s
+ T     253       7       120  98.30%   36569.530879    37560              2.64%     1168     31    942     49535     8.0s
+       392       0       195 100.00%   37560           37560              0.00%     1225     24   1279     56624     9.2s
+
+Solving report
+  Status            Optimal
+  Primal bound      37560
+  Dual bound        37560
+  Gap               0%
+  P-D integral      0.314445940262
+  Solution status   feasible
+                    37560 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            9.23
+                    0.17 (Presolve)
+                        MIP    time [calls] = 0.04 [1]
+                        subMIP time [calls] = 0.12 [10]
+                    9.06 (Solve)
+                        MIP    time [calls] = 5.71 [1]
+                        subMIP time [calls] = 3.34 [10]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [10]
+  Max sub-MIP depth 6
+  Nodes             392
+  Repair LPs        0
+  LP iterations     56624
+                    25779 (strong br.)
+                    867 (separation)
+                    16222 (heuristics)
+(experiment = "P75", scenarios = 132, formulation = "separable_box", shared_readiness_assignment_blocks = 181, variables = 1419, constraints = 1583, solver = "HiGHS", julia_version = "1.13.0", jump_version = "1.31.2", highs_jl_version = "1.25.4", termination_status = "OPTIMAL", primal_status = "FEASIBLE_POINT", objective_total_sec = 37560.0, objective_mean_min = 15.268292682926829, objective_bound_total_sec = 37560.0, objective_bound_mean_min = 15.268292682926829, relative_gap = 0.0, absolute_gap_total_sec = 0.0, build_sec = 0.5315063, solver_sec = 9.237328052520752, elapsed_sec = 9.7929093, replay_worst_total_sec = 37560, solver_shifts_min = "1;-2;-1;-1;0;1")
+Running HiGHS 1.15.1 (git hash: 04024d701f): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Using BLAS: libblastrampoline 
+MIP has 1597 rows; 1424 cols; 9175 nonzeros; 43 integer variables (43 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+03]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 8e+02]
+Presolving model
+455 rows, 284 cols, 4287 nonzeros 0s
+350 rows, 277 cols, 3381 nonzeros 0s
+303 rows, 266 cols, 3002 nonzeros 0s
+Presolve reductions: rows 303(-1294); columns 266(-1158); nonzeros 3002(-6173) 
+
+Solving MIP model with:
+   303 rows
+   266 cols (38 binary, 0 integer, 0 implied int., 228 continuous, 0 domain fixed)
+   3002 nonzeros
+   Thread count 1 (of 14 threads). Using 1 max workers. Parallel search off
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   27240           inf                  inf        0      0      0         0     0.1s
+ R       0       0         0   0.00%   36481.038727    40140              9.12%        0      0      0       209     0.1s
+ L       0       0         0   0.00%   36653.025841    37920              3.34%      526     22      0       481     1.3s
+        11       1         4  15.62%   36653.025841    37920              3.34%      539     12     34     15363     6.3s
+ T     106       2        52  97.46%   36954.648671    37920              2.55%      783     20    499     43397     9.9s
+
+Restarting search from the root node
+       245       0         0 100.00%   37920           37920              0.00%        1    325      0     49387    11.1s
+
+Solving report
+  Status            Optimal
+  Primal bound      37920
+  Dual bound        37920
+  Gap               0%
+  P-D integral      0.41476804835
+  Solution status   feasible
+                    37920 (objective)
+                    0 (bound viol.)
+                    9.48214535922e-13 (int. viol.)
+                    0 (row viol.)
+  Timing            11.13
+                    0.47 (Presolve)
+                        MIP    time [calls] = 0.09 [1]
+                        subMIP time [calls] = 0.39 [33]
+                    10.63 (Solve)
+                        MIP    time [calls] = 6.17 [1]
+                        subMIP time [calls] = 4.45 [33]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [33]
+  Max sub-MIP depth 8
+  Nodes             245
+  Repair LPs        0
+  LP iterations     49387
+                    24138 (strong br.)
+                    479 (separation)
+                    15568 (heuristics)
+(experiment = "P90", scenarios = 256, formulation = "separable_box", shared_readiness_assignment_blocks = 186, variables = 1424, constraints = 1597, solver = "HiGHS", julia_version = "1.13.0", jump_version = "1.31.2", highs_jl_version = "1.25.4", termination_status = "OPTIMAL", primal_status = "FEASIBLE_POINT", objective_total_sec = 37919.9999999987, objective_mean_min = 15.414634146340934, objective_bound_total_sec = 37919.9999999987, objective_bound_mean_min = 15.414634146340934, relative_gap = 0.0, absolute_gap_total_sec = 0.0, build_sec = 0.0281848, solver_sec = 11.131216764450073, elapsed_sec = 11.197569, replay_worst_total_sec = 37920, solver_shifts_min = "1;-2;-1;3;3;1")
+Running HiGHS 1.15.1 (git hash: 04024d701f): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Using BLAS: libblastrampoline 
+MIP has 1604 rows; 1426 cols; 9869 nonzeros; 43 integer variables (43 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+03]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 8e+02]
+Presolving model
+460 rows, 284 cols, 4599 nonzeros 0s
+355 rows, 277 cols, 3669 nonzeros 0s
+308 rows, 266 cols, 3260 nonzeros 0s
+Presolve reductions: rows 308(-1296); columns 266(-1160); nonzeros 3260(-6609) 
+
+Solving MIP model with:
+   308 rows
+   266 cols (38 binary, 0 integer, 0 implied int., 228 continuous, 0 domain fixed)
+   3260 nonzeros
+   Thread count 1 (of 14 threads). Using 1 max workers. Parallel search off
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   27660           inf                  inf        0      0      0         0     0.1s
+ R       0       0         0   0.00%   36698.06267     41220             10.97%        0      0      0       230     0.2s
+ C       0       0         0   0.00%   36935.968341    41100             10.13%      272     11      0       409     0.4s
+ L       0       0         0   0.00%   37003.222865    38640              4.24%      703     25      0       586     1.8s
+ B       9       0         3  15.62%   37003.222865    38580              4.09%      719     14     89     16978     6.8s
+ T      77       0        37  60.16%   37003.222865    38580              4.09%      808     14    384     30273     8.6s
+       631       0       315 100.00%   38580           38580              0.00%     1640     32   1709     66142    13.5s
+
+Solving report
+  Status            Optimal
+  Primal bound      38580
+  Dual bound        38580
+  Gap               0%
+  P-D integral      0.60425878101
+  Solution status   feasible
+                    38580 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            13.46
+                    0.45 (Presolve)
+                        MIP    time [calls] = 0.10 [1]
+                        subMIP time [calls] = 0.34 [37]
+                    12.98 (Solve)
+                        MIP    time [calls] = 8.41 [1]
+                        subMIP time [calls] = 4.57 [37]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [37]
+  Max sub-MIP depth 12
+  Nodes             631
+  Repair LPs        0
+  LP iterations     66142
+                    27985 (strong br.)
+                    1303 (separation)
+                    14128 (heuristics)
+(experiment = "P95", scenarios = 342, formulation = "separable_box", shared_readiness_assignment_blocks = 188, variables = 1426, constraints = 1604, solver = "HiGHS", julia_version = "1.13.0", jump_version = "1.31.2", highs_jl_version = "1.25.4", termination_status = "OPTIMAL", primal_status = "FEASIBLE_POINT", objective_total_sec = 38580.0, objective_mean_min = 15.682926829268293, objective_bound_total_sec = 38580.0, objective_bound_mean_min = 15.682926829268293, relative_gap = 0.0, absolute_gap_total_sec = 0.0, build_sec = 0.0664867, solver_sec = 13.463743925094604, elapsed_sec = 13.5741345, replay_worst_total_sec = 38580, solver_shifts_min = "1;-2;3;1;5;1")
+Running HiGHS 1.15.1 (git hash: 04024d701f): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Using BLAS: libblastrampoline 
+MIP has 1646 rows; 1450 cols; 11922 nonzeros; 43 integer variables (43 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+03]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 8e+02]
+Presolving model
+478 rows, 284 cols, 5489 nonzeros 0s
+371 rows, 275 cols, 4451 nonzeros 0s
+320 rows, 266 cols, 3997 nonzeros 0s
+Presolve reductions: rows 320(-1326); columns 266(-1184); nonzeros 3997(-7925) 
+
+Solving MIP model with:
+   320 rows
+   266 cols (38 binary, 0 integer, 0 implied int., 228 continuous, 0 domain fixed)
+   3997 nonzeros
+   Thread count 1 (of 14 threads). Using 1 max workers. Parallel search off
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   27660           inf                  inf        0      0      0         0     0.1s
+ R       0       0         0   0.00%   36712.489978    39840              7.85%        0      0      0       228     0.2s
+ L       0       0         0   0.00%   36990.127688    38640              4.27%      531     21      1       587     1.6s
+ B      35       0        16  39.06%   36990.127688    38640              4.27%      572     12    175     21747     6.4s
+ T     478      10       233  98.09%   37572.997758    38580              2.61%     1500     28   1279     58377    10.1s
+       691       0       345 100.00%   38580           38580              0.00%     1679     19   1755     66767    11.2s
+
+Solving report
+  Status            Optimal
+  Primal bound      38580
+  Dual bound        38580
+  Gap               0%
+  P-D integral      0.466776264594
+  Solution status   feasible
+                    38580 (objective)
+                    0 (bound viol.)
+                    2.6645352591e-15 (int. viol.)
+                    0 (row viol.)
+  Timing            11.21
+                    0.42 (Presolve)
+                        MIP    time [calls] = 0.09 [1]
+                        subMIP time [calls] = 0.33 [35]
+                    10.77 (Solve)
+                        MIP    time [calls] = 6.70 [1]
+                        subMIP time [calls] = 4.08 [35]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [35]
+  Max sub-MIP depth 8
+  Nodes             691
+  Repair LPs        0
+  LP iterations     66767
+                    25089 (strong br.)
+                    1805 (separation)
+                    16162 (heuristics)
+(experiment = "two_sided_P05_P95", scenarios = 594, formulation = "separable_box", shared_readiness_assignment_blocks = 194, variables = 1450, constraints = 1646, solver = "HiGHS", julia_version = "1.13.0", jump_version = "1.31.2", highs_jl_version = "1.25.4", termination_status = "OPTIMAL", primal_status = "FEASIBLE_POINT", objective_total_sec = 38580.00000000069, objective_mean_min = 15.682926829268574, objective_bound_total_sec = 38580.00000000069, objective_bound_mean_min = 15.682926829268574, relative_gap = 0.0, absolute_gap_total_sec = 0.0, build_sec = 0.0355206, solver_sec = 11.21599292755127, elapsed_sec = 11.2949019, replay_worst_total_sec = 38580, solver_shifts_min = "1;-1;-1;-2;1;0")

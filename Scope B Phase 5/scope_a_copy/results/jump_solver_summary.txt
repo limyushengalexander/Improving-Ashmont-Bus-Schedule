@@ -1,0 +1,18 @@
+solution_summary(; result = 1, verbose = false)
+├ solver_name          : HiGHS
+├ Termination
+│ ├ termination_status : OPTIMAL
+│ ├ result_count       : 1
+│ ├ raw_status         : kHighsModelStatusOptimal
+│ └ objective_bound    : 1.24634e+01
+├ Solution (result = 1)
+│ ├ primal_status        : FEASIBLE_POINT
+│ ├ dual_status          : NO_SOLUTION
+│ ├ objective_value      : 1.24634e+01
+│ ├ dual_objective_value : 0.00000e+00
+│ └ relative_gap         : 0.00000e+00
+└ Work counters
+  ├ solve_time (sec)   : 6.80890e-02
+  ├ simplex_iterations : 233
+  ├ barrier_iterations : 0
+  └ node_count         : 1

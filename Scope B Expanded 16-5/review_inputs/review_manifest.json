@@ -1,0 +1,58 @@
+{
+  "status": "prepared_for_review",
+  "training_dates": [
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23"
+  ],
+  "heldout_dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+  ],
+  "observed_training": 649,
+  "imputed_training": 7,
+  "observed_heldout": 204,
+  "imputed_heldout": 1,
+  "approach_b_training_scenarios": 17,
+  "heldout_scenarios": 5,
+  "original_complete_day_rows_preserved": {
+    "training": 410,
+    "heldout": 164
+  },
+  "dataset_c_sha256": "0a655f886b1cf296c33e32815c7da664e02c3384ae0f3d5a12c9ac9b0689a039",
+  "upstream_evidence_sha256": {
+    "upstream_alternatives.csv": "e9936e3cf968674c8dd0d9c1371fbac051ca10072c375be310715b1571d71a66",
+    "upstream_donor_exclusions.csv": "9a5aa0cf27a286e958b0aed80962698925e26d1fe95c35362c25f87f44a6ebf1",
+    "upstream_targets.csv": "becb54be5ecd5d13751b9d00707d632742edc0d0e4ce899b3d3b9e60793bb04d",
+    "upstream_training_donors.csv": "f91fbca10bdd5fdf14e5853bc7fb7166273862a8c5cfcbc3aa8ea6dc1f51bd62"
+  },
+  "outputs_sha256": {
+    "approach_a_calibration.csv": "75241035eb8cfd08e59cfc98f02d1591322b4524ac1d1e7cb2d7ed00a189a8fb",
+    "date_allocations.csv": "c747854f9972330fadc17d373c91685f89b58c7764bb5eb2d91c638b94a94a3c",
+    "heldout_arrivals.csv": "b8afc3fe580d05344ef41a8fe902381c89cbc797acfc8161a890d63f268b809b",
+    "historical_heldout_scenarios.csv": "36187132a82538f38d477379c8af8184f7f7ba7a35cd66acdf1f348ace7ad5e8",
+    "historical_training_scenarios.csv": "c8505c09f6c587b8871655d017f95c30b9bcf9bcd54ccd62d2cf38e500750252",
+    "imputation_masked_training_predictions.csv": "bb70f7e92e9206ec1a7938442206bf07844eff05e56c6bc4f5ad00300caf76f0",
+    "imputation_validation.csv": "04d7560b416e16e524583b62de7146f2a74773f21068f1e610d7505b36e45bb6",
+    "imputations.csv": "0b9e35fa0144ec30a3d31f52c971ab576811d63731fc99d283cae906e75269e9",
+    "training_arrivals.csv": "8d621acd3d6ab846262fe006b649f40facf242543e11dba8f8fd5c8dfd0c0278",
+    "training_daily_statistics.csv": "963190b2e8403a195b3f4cf300b32ab2226359438e9770610d8b40d40e91a604",
+    "training_route_statistics.csv": "c9c1e032767541acff02367a09317728a28e8a680b8b542169446b1b6c004c7b"
+  }
+}

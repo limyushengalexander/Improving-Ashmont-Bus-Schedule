@@ -1,0 +1,54 @@
+{
+  "input_sha256": {
+    "Scope B Phase 5/results/freeze/freeze_manifest.json": "c0927721eb9d5d5021c4d655c9f86d57c165b045a319400b540591ad27442aaa",
+    "Scope B Phase 5/results/freeze/verification_summary.csv": "e0a112826fc742c8e3f87acf44d8de67b335fac9c4e23c3fd6f01a2bace08efa",
+    "Scope B Phase 5/results/replay/summary.json": "6d7844b755240564e9328d6e71c40c6963d73371cec2ff64c4b983beaef6a323",
+    "Scope B Phase 5/results/freeze/frozen_timetables.csv": "9ebd03a4b100f57ac21a538e78a79bb345669018ab5256609f4abac3f18f8f3d",
+    "Scope B Expanded Primary/phase5/results/freeze/freeze_manifest.json": "9ed4d62c2546540fcb87b3d75c34686679a64984cdaf87e1a0786f777780655e",
+    "Scope B Expanded Primary/phase5/results/freeze/verification_summary.csv": "457b54b3f420a62ea6d195e645404285f6ca009c0f7ae8e81d781e64322df55c",
+    "Scope B Expanded Primary/phase5/results/replay/summary.json": "f1242da17b7a8f23d46e378244fe526eefa270ec7a75179e04c6623901ae966b",
+    "Scope B Expanded Primary/phase5/results/freeze/frozen_timetables.csv": "ee0e9ede8b350a43c513152401d5e2d3ebeb0383a1ba471624820309641ab3ea",
+    "MBTA_All_In_One_Validated_ScopeA_2026-11-22/model/inputs/incoming.csv": "08d2ce211c57e06cc964cd0a215db723cf24e1f2eee0917f47917795f99fbce6",
+    "MBTA_All_In_One_Validated_ScopeA_2026-11-22/model/inputs/outgoing.csv": "3b9f144596ea70a54d4f59378770370602b903146f6e32c95c8ca728bb4f000f",
+    "MBTA_All_In_One_Validated_ScopeA_2026-11-22/model/inputs/model_parameters.csv": "4620ea7a28c14ee592626ea8c470efe70145f6ff1070df74ecc3fb73414e2d94",
+    "Scope B Expanded Primary/inputs/freeze_manifest.json": "11b5424a0830cc828f5f2dea2fd76d9a06929a42ddb64baa3273fe16ebad9ca2",
+    "Data Dec 6 2026/Scope B Training and Testing/approach_a_candidate_boxes.csv": "1381cb5077d1eda6c645aaaaba218cd3bb50e133dd440c1500e39db874f9e09f",
+    "Data Dec 6 2026/Scope B Training and Testing/historical_training_scenarios.csv": "3a554dd4a8fa2a26b298cc3b08ba7b81c04824bf5ec633b9b2102689a7f9a476",
+    "Scope B Expanded Primary/inputs/approach_a_candidate_boxes.csv": "3451b284248891445f68ec4c8d4cefb0ffc169b93012218d4dc30b6678277785",
+    "Scope B Expanded Primary/inputs/historical_training_scenarios.csv": "c8505c09f6c587b8871655d017f95c30b9bcf9bcd54ccd62d2cf38e500750252",
+    "Scope B Expanded Primary/inputs/historical_heldout_scenarios.csv": "36187132a82538f38d477379c8af8184f7f7ba7a35cd66acdf1f348ace7ad5e8",
+    "Data Dec 6 2026/Scope B Training and Testing/historical_heldout_scenarios.csv": "e61a5f4743e8b75e31c78e362a83dd82bed650642c95d4502f86fe48292eda70",
+    "Scope B Expanded Primary/inputs/heldout_arrivals.csv": "d16cea978850806d97ef0cbcb3233d7d0454787799357eba9808eddc2aef0b47"
+  },
+  "output_sha256": {
+    "all_fixed_timetables.csv": "60d7cad5a3953c347c54454e7bb25d199babcce19ea9fc2651b9e95548616feb",
+    "heldout_by_day.csv": "15ade94ef74dbe86489c140af67ec5bca74a86220594d2a9a0240baf8d98c2d6",
+    "heldout_connections.csv": "835ffe3b35ab114c336864fb870ef67e142f08488907cb6b00f5f381dc9262c2",
+    "main_comparison.csv": "74023e4257466fb9a44ddb32c4591444d408706265ff8cf98d120bebda1fce1f",
+    "matched_heuristic_benchmarks.csv": "80e8e6966af71677e99f8b1985e85aad71e037fdc39f30c82a053d700db9a904",
+    "scenario_membership.csv": "1925f553e5c311dd02f073aad0eff081c250c5f3597e3364ca31c00b4a19dee6",
+    "scenario_scores.csv": "ec93b8beda2e82721baa8a489025230f8c297e3958cdea94556fc4c225a59b3a",
+    "set_scores.csv": "970cecbec8a55943139f9deb480ff8e2179c73ac18a9167843679e1e4f6ababd",
+    "timetables.csv": "02f7e2dc6c8fbf30bec087bdd1eba727864e180c645a6810bb30bc2dea529918"
+  },
+  "timetable_labels": 24,
+  "distinct_shift_vectors": 13,
+  "distinct_scenarios": 665,
+  "eligible_departures": 37,
+  "opportunities_per_scenario": 41,
+  "earliest_connections_per_distinct_vector": 27265,
+  "training_and_heuristic_pairs_reproduced": 12,
+  "short_wait_threshold_sec_inclusive": 600,
+  "run_utc": {
+    "start": "2026-12-07T22:14:14.760430+00:00",
+    "end": "2026-12-07T22:14:15.352730+00:00"
+  },
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "evaluator_sha256": {
+    "evaluate.py": "93d8258ed85aa5e2a14981d651f111ec9c744363c1a7524c10bc4da3ed9902d1",
+    "scenario_inputs.py": "e4af17914ba7243043c620e2730baeb0db09ddb6510d60db60f7a9e64bf8f5bb"
+  }
+}

@@ -1,0 +1,2 @@
+scenario_id,total_wait_sec,mean_wait_min,max_individual_wait_sec
+nominal,30660,12.463414634146341,1620

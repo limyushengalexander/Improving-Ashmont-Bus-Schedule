@@ -1,0 +1,14 @@
+# The project verifies SHA-256 hashes of its archived input, code, and output bytes.
+"/MBTA_All_In_One_Validated_ScopeA_2026-11-22/**" -text
+"/Scope B Phase 5/**" -text
+"/Scope B Expanded 16-5/**" -text
+"/Scope B Expanded Primary/**" -text
+"/Data Dec 6 2026/**" -text
+*.zip binary
+*.parquet binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.mp4 binary
+*.png binary

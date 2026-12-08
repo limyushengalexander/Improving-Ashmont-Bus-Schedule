@@ -1,0 +1,9 @@
+split,service_date,route_id,trip_id,scheduled_time,estimated_time,delay_sec,estimate_method,confidence_flag
+training,2026-10-01,23,78182211,17:58:00,18:16:24,1104,upstream_remaining_median,imputed
+training,2026-10-07,22,78181460,18:12:00,18:20:45,525,same_slot_median,low_confidence_vehicle_ambiguity
+training,2026-10-16,22,79306584,18:12:00,18:15:58,238,upstream_remaining_median,imputed
+training,2026-10-20,23,78182226,16:15:00,16:15:44,44,upstream_remaining_median,imputed
+training,2026-10-21,22,78181435,16:05:00,16:10:17,317,same_slot_median,imputed
+training,2026-10-22,22,78182000,16:45:00,16:51:57,417,same_slot_median,imputed
+training,2026-10-22,22,78181453,17:46:00,18:24:29,2309,upstream_remaining_median,imputed
+heldout,2026-10-27,23,78182231,18:19:00,18:49:38,1838,upstream_remaining_median,origin_only_completion_unconfirmed

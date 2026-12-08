@@ -1,0 +1,8 @@
+# Python 3.12. NumPy powers enumeration and replay. ReportLab and PDFium render the figures.
+numpy==2.3.5
+reportlab==4.4.9
+pypdfium2==5.13.0
+pandas==3.0.1
+Pillow==13.0.0
+# Used to verify the pre-optimization source extracts.
+pyarrow==26.0.1

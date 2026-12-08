@@ -1,0 +1,9 @@
+# The study trip extracts and frozen solver inputs are versioned.
+/Data Dec 6 2026/LAMP_ALL_Bus_Events.parquet
+/Data Dec 6 2026/LAMP_RECENT_Bus_Events.parquet
+/Data Dec 6 2026/MBTA_Bus_Arrival_Departure_Times_2026.zip
+/.phase7-slide-build/
+/.phase7-video-build/
+/Phase 7/.report_work/
+__pycache__/
+~$*

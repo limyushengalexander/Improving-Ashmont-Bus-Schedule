@@ -1,0 +1,42 @@
+{
+  "training_dates": [
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23"
+  ],
+  "heldout_dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+  ],
+  "historical_training_including_nominal": 17,
+  "approach_a_observed_training_by_route": {
+    "22": 283,
+    "23": 366
+  },
+  "review_manifest_sha256": "28fc148a15c76a24e9dc678e6e83cb669f41249cdc95a3a172bb941939cf5815",
+  "protected_files_manifest_sha256": "479f8b8c6b55d0f528c0b457c318ea71d2ee4545edee5e130c0a6ccaeaad261f",
+  "csv_sha256": {
+    "approach_a_candidate_boxes.csv": "3451b284248891445f68ec4c8d4cefb0ffc169b93012218d4dc30b6678277785",
+    "heldout_arrivals.csv": "d16cea978850806d97ef0cbcb3233d7d0454787799357eba9808eddc2aef0b47",
+    "historical_heldout_scenarios.csv": "36187132a82538f38d477379c8af8184f7f7ba7a35cd66acdf1f348ace7ad5e8",
+    "historical_training_scenarios.csv": "c8505c09f6c587b8871655d017f95c30b9bcf9bcd54ccd62d2cf38e500750252",
+    "imputation_flags.csv": "57809705a70ae86184d4fd403ec8101ca0ba9fb40253ea9b204f7201618d4d51",
+    "training_arrivals.csv": "3146c104eaee4782e973a43e58efc3e313342ec6a48c8144b124ae7fe0cb0b53"
+  }
+}

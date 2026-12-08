@@ -1,0 +1,7 @@
+﻿target_date,route_id,target_trip_id,anchor_vehicle,anchor_stop_id,anchor_seq,donor_date,donor_trip_id,reason
+2026-10-07,22,78181460,1891,17862,1,2026-10-15,78181460,no_unique_vehicle_with_matching_anchor_and_LAMP_terminal
+2026-10-07,22,78181460,1891,17862,1,2026-10-20,78181460,no_unique_vehicle_with_matching_anchor_and_LAMP_terminal
+2026-10-16,22,79306584,1733,17862,1,2026-10-15,78181460,no_unique_vehicle_with_matching_anchor_and_LAMP_terminal
+2026-10-16,22,79306584,1733,17862,1,2026-10-20,78181460,no_unique_vehicle_with_matching_anchor_and_LAMP_terminal
+2026-10-22,22,78181453,1773,415,15,2026-10-23,78977917,no_unique_vehicle_with_matching_anchor_and_LAMP_terminal
+2026-10-27,23,78182231,1913,17863,1,2026-10-08,78182231,no_unique_vehicle_with_matching_anchor_and_LAMP_terminal

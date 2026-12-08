@@ -1,0 +1,2 @@
+experiment,scenarios,formulation,shared_readiness_assignment_blocks,variables,constraints,solver,julia_version,jump_version,highs_jl_version,termination_status,primal_status,objective_total_sec,objective_mean_min,objective_bound_total_sec,objective_bound_mean_min,relative_gap,absolute_gap_total_sec,build_sec,solver_sec,elapsed_sec,replay_worst_total_sec,solver_shifts_min
+P95,342,separable_box,188,1426,1604,HiGHS,1.13.0,1.31.2,1.25.4,OPTIMAL,FEASIBLE_POINT,38580.0,15.682926829268293,38580.0,15.682926829268293,0.0,0.0,0.0664867,13.463743925094604,13.5741345,38580,1;-2;3;1;5;1

@@ -1,0 +1,8 @@
+﻿service_date,route_22_scheduled,route_22_observed,route_22_missing,route_23_scheduled,route_23_observed,route_23_missing,scheduled_count,observation_count,missing_count
+2026-10-01,18,18,0,23,22,1,41,40,1
+2026-10-07,18,17,1,23,23,0,41,40,1
+2026-10-16,18,17,1,23,23,0,41,40,1
+2026-10-20,18,18,0,23,22,1,41,40,1
+2026-10-21,18,17,1,23,23,0,41,40,1
+2026-10-22,18,16,2,23,23,0,41,39,2
+2026-10-27,18,18,0,23,22,1,41,40,1

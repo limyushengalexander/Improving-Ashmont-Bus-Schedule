@@ -1,0 +1,33 @@
+﻿method,population,n,mean_error_sec,mae_sec,median_abs_error_sec,rmse_sec,p90_abs_error_sec,max_abs_error_sec,within_180_sec_count,within_p25_p75_count
+same_slot_median,all_training,649,-48.317411,370.163328,302,482.164655,741.4,2153,187,282
+same_slot_median,route_22,283,-44.487633,303.809187,238,412.473766,581.0,2153,103,124
+same_slot_median,route_23,366,-51.278689,421.469945,344.0,529.803588,822.5,1895,84,158
+same_slot_median,affected_slots,105,-43.4,339.4,264,422.218844,704.8,1016,28,45
+same_slot_median,2026-10-01 R23 17:58:00 | all available slot days,15,-135.533333,392.866667,300,487.409957,852.4,897,5,7
+same_slot_median,2026-10-01 R23 17:58:00 | paired training days,15,-135.533333,392.866667,300,487.409957,852.4,897,5,7
+same_slot_median_with_anchor_floor,2026-10-01 R23 17:58:00 | paired training days,15,-135.533333,392.866667,300,487.409957,852.4,897,5,7
+upstream_remaining_median,2026-10-01 R23 17:58:00 | paired training days,15,-51.933333,257.133333,206,328.794465,535.6,736,7,7
+rule_refit_without_masked_day,2026-10-01 R23 17:58:00 | paired training days,15,-51.933333,257.133333,206,328.794465,535.6,736,7,7
+same_slot_median,2026-10-07 R22 18:12:00 | all available slot days,14,9,292.857143,270.0,326.011174,483.6,564,4,6
+same_slot_median,2026-10-16 R22 18:12:00 | all available slot days,14,9,292.857143,270.0,326.011174,483.6,564,4,6
+same_slot_median,2026-10-16 R22 18:12:00 | paired training days,12,-2.833333,301.833333,280.0,336.764507,487.2,564,3,5
+same_slot_median_with_anchor_floor,2026-10-16 R22 18:12:00 | paired training days,12,-2.833333,301.833333,280.0,336.764507,487.2,564,3,5
+upstream_remaining_median,2026-10-16 R22 18:12:00 | paired training days,12,96,233.5,141.0,322.81393,561.3,653,7,6
+rule_refit_without_masked_day,2026-10-16 R22 18:12:00 | paired training days,12,28.5,300.333333,311.5,363.68897,561.3,653,5,4
+same_slot_median,2026-10-20 R23 16:15:00 | all available slot days,15,-155.466667,478.933333,313,605.474359,954.8,995,3,6
+same_slot_median,2026-10-20 R23 16:15:00 | paired training days,15,-155.466667,478.933333,313,605.474359,954.8,995,3,6
+same_slot_median_with_anchor_floor,2026-10-20 R23 16:15:00 | paired training days,15,-155.466667,478.933333,313,605.474359,954.8,995,3,6
+upstream_remaining_median,2026-10-20 R23 16:15:00 | paired training days,15,-139,321.266667,250,445.99574,844.4,1015,5,7
+rule_refit_without_masked_day,2026-10-20 R23 16:15:00 | paired training days,15,-139,321.266667,250,445.99574,844.4,1015,5,7
+same_slot_median,2026-10-21 R22 16:05:00 | all available slot days,15,16.133333,310.933333,219,411.132582,688.4,1016,4,6
+same_slot_median,2026-10-22 R22 16:45:00 | all available slot days,15,-46.666667,305.333333,247,359.313419,514.0,697,4,7
+same_slot_median,2026-10-22 R22 17:46:00 | all available slot days,15,-51.933333,310.2,231,355.150203,540.0,597,4,7
+same_slot_median,2026-10-22 R22 17:46:00 | paired training days,14,-64.214286,323.785714,296.0,366.213735,546.0,597,3,6
+same_slot_median_with_anchor_floor,2026-10-22 R22 17:46:00 | paired training days,14,-64.214286,323.785714,296.0,366.213735,546.0,597,3,6
+upstream_remaining_median,2026-10-22 R22 17:46:00 | paired training days,14,-66.214286,242.357143,182.0,325.829381,443.5,853,7,6
+rule_refit_without_masked_day,2026-10-22 R22 17:46:00 | paired training days,14,-95.928571,272.071429,209.5,345.568166,449.2,853,6,5
+same_slot_median,2026-10-27 R23 18:19:00 | all available slot days,16,57.4375,285.1875,265.0,335.756701,507.0,678,4,6
+same_slot_median,2026-10-27 R23 18:19:00 | paired training days,15,97.733333,267.733333,259,316.703015,429.0,678,4,6
+same_slot_median_with_anchor_floor,2026-10-27 R23 18:19:00 | paired training days,15,97.733333,267.733333,259,316.703015,429.0,678,4,6
+upstream_remaining_median,2026-10-27 R23 18:19:00 | paired training days,15,20.266667,176.533333,124,225.98643,395.8,445,10,6
+rule_refit_without_masked_day,2026-10-27 R23 18:19:00 | paired training days,15,20.266667,176.533333,124,225.98643,395.8,445,10,6

@@ -1,0 +1,83 @@
+{
+  "experiments": {
+    "nominal": {
+      "heuristic_shifts_min": [
+        -2,
+        0,
+        -2,
+        -1,
+        2,
+        0
+      ],
+      "heuristic_worst_total_sec": 30660,
+      "heuristic_worst_mean_min": 12.463414634146341,
+      "elapsed_sec": 0.006597899948246777
+    },
+    "P75": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        -2,
+        0,
+        -1,
+        0
+      ],
+      "heuristic_worst_total_sec": 38520,
+      "heuristic_worst_mean_min": 15.658536585365853,
+      "elapsed_sec": 0.1236833999864757
+    },
+    "P90": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        4,
+        0,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39600,
+      "heuristic_worst_mean_min": 16.097560975609756,
+      "elapsed_sec": 0.2227522999746725
+    },
+    "P95": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        4,
+        0,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39600,
+      "heuristic_worst_mean_min": 16.097560975609756,
+      "elapsed_sec": 0.27603970002382994
+    },
+    "two_sided_P05_P95": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        4,
+        0,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39600,
+      "heuristic_worst_mean_min": 16.097560975609756,
+      "elapsed_sec": 0.47331689996644855
+    },
+    "historical": {
+      "heuristic_shifts_min": [
+        -2,
+        2,
+        0,
+        2,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39403,
+      "heuristic_worst_mean_min": 16.017479674796746,
+      "elapsed_sec": 0.01427379995584488
+    }
+  },
+  "elapsed_sec": 1.1869251999305561
+}

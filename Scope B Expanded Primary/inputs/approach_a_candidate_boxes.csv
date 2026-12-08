@@ -1,0 +1,6 @@
+candidate_set,route_22_lower_min,route_22_upper_min,route_23_lower_min,route_23_upper_min,scenario_count
+nominal,0,0,0,0,1
+P75,0,11,0,9,120
+P90,0,15,0,15,256
+P95,0,18,0,18,361
+two_sided_P05_P95,-4,18,-9,18,644

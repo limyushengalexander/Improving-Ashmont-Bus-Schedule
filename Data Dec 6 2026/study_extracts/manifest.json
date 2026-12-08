@@ -1,0 +1,38 @@
+{
+  "selection": "861 dated Route 22/23 study trips from Dataset C, all stops, outbound direction.",
+  "study_slots": 861,
+  "service_days": 21,
+  "monthly_timepoint_rows": 8232,
+  "lamp_stop_rows": 24676,
+  "lamp_columns": [
+    "service_date",
+    "route_id",
+    "direction_id",
+    "trip_id",
+    "trip_id_gtfs",
+    "vehicle_label",
+    "stop_id",
+    "gtfs_stop_sequence",
+    "stop_sequence",
+    "stop_arrival_seconds",
+    "stop_departure_seconds",
+    "plan_stop_departure_sam",
+    "tm_actual_arrival_time_sam",
+    "tm_actual_departure_time_sam",
+    "waiver_remark",
+    "is_full_trip",
+    "schedule_joined",
+    "gtfs_departure_dt",
+    "gtfs_arrival_dt"
+  ],
+  "pyarrow": "26.0.1",
+  "source_sizes_bytes": {
+    "LAMP_ALL_Bus_Events.parquet": 9260274956,
+    "MBTA_Bus_Arrival_Departure_Times_2026.zip": 315343244
+  },
+  "dataset_c_sha256": "0a655f886b1cf296c33e32815c7da664e02c3384ae0f3d5a12c9ac9b0689a039",
+  "extract_sha256": {
+    "lamp_study_trips.parquet": "0d7b530bdee6642c7b61d0d80fc99c5b228e630cd084fbebae776afe061faf32",
+    "monthly_study_trips.zip": "c8cadb440e845969f79fdeda11ec52ecf15b4d71f0d9fe718020b437680aa9c7"
+  }
+}

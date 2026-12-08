@@ -1,0 +1,234 @@
+{
+  "experiments": {
+    "nominal": {
+      "heuristic_shifts_min": [
+        -2,
+        0,
+        -2,
+        -1,
+        2,
+        0
+      ],
+      "heuristic_worst_total_sec": 30660,
+      "heuristic_worst_mean_min": 12.463414634146341,
+      "shifts_min": [
+        -2,
+        0,
+        -2,
+        -1,
+        2,
+        0
+      ],
+      "scenario_count": 1,
+      "worst_total_wait_sec": 30660,
+      "worst_mean_wait_min": 12.463414634146341,
+      "worst_scenarios": [
+        "r22_+0_r23_+0"
+      ],
+      "max_individual_wait_sec": 1620,
+      "equality_connections": 7,
+      "after_1920_count": 0,
+      "feasible": true,
+      "stranded": 0,
+      "eligible_departures": 37,
+      "replayed_waits": 41,
+      "every_scenario_reconciled": true,
+      "optimal_timetable_count": 1,
+      "heuristic_excess_total_sec": 0,
+      "heuristic_excess_mean_min": 0.0,
+      "elapsed_sec": 0.005389099940657616
+    },
+    "P75": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "heuristic_worst_total_sec": 38460,
+      "heuristic_worst_mean_min": 15.634146341463413,
+      "shifts_min": [
+        1,
+        -2,
+        -1,
+        -2,
+        0,
+        1
+      ],
+      "scenario_count": 120,
+      "worst_total_wait_sec": 37140,
+      "worst_mean_wait_min": 15.097560975609756,
+      "worst_scenarios": [
+        "r22_+2_r23_+0",
+        "r22_+2_r23_+5"
+      ],
+      "max_individual_wait_sec": 1920,
+      "equality_connections": 176,
+      "after_1920_count": 0,
+      "feasible": true,
+      "stranded": 0,
+      "eligible_departures": 37,
+      "replayed_waits": 4920,
+      "every_scenario_reconciled": true,
+      "optimal_timetable_count": 1,
+      "heuristic_excess_total_sec": 1320,
+      "heuristic_excess_mean_min": 0.5365853658536586,
+      "elapsed_sec": 0.08808889996726066
+    },
+    "P90": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        4,
+        0,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39600,
+      "heuristic_worst_mean_min": 16.097560975609756,
+      "shifts_min": [
+        1,
+        -2,
+        -1,
+        3,
+        3,
+        1
+      ],
+      "scenario_count": 256,
+      "worst_total_wait_sec": 37920,
+      "worst_mean_wait_min": 15.414634146341463,
+      "worst_scenarios": [
+        "r22_+5_r23_+2"
+      ],
+      "max_individual_wait_sec": 1980,
+      "equality_connections": 384,
+      "after_1920_count": 0,
+      "feasible": true,
+      "stranded": 0,
+      "eligible_departures": 37,
+      "replayed_waits": 10496,
+      "every_scenario_reconciled": true,
+      "optimal_timetable_count": 1,
+      "heuristic_excess_total_sec": 1680,
+      "heuristic_excess_mean_min": 0.6829268292682927,
+      "elapsed_sec": 0.190293199964799
+    },
+    "P95": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        4,
+        0,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39600,
+      "heuristic_worst_mean_min": 16.097560975609756,
+      "shifts_min": [
+        1,
+        -1,
+        -1,
+        -2,
+        1,
+        0
+      ],
+      "scenario_count": 361,
+      "worst_total_wait_sec": 38580,
+      "worst_mean_wait_min": 15.682926829268293,
+      "worst_scenarios": [
+        "r22_+15_r23_+11"
+      ],
+      "max_individual_wait_sec": 1920,
+      "equality_connections": 475,
+      "after_1920_count": 0,
+      "feasible": true,
+      "stranded": 0,
+      "eligible_departures": 37,
+      "replayed_waits": 14801,
+      "every_scenario_reconciled": true,
+      "optimal_timetable_count": 2,
+      "heuristic_excess_total_sec": 1020,
+      "heuristic_excess_mean_min": 0.41463414634146345,
+      "elapsed_sec": 0.24350820004474372
+    },
+    "two_sided_P05_P95": {
+      "heuristic_shifts_min": [
+        0,
+        -1,
+        4,
+        0,
+        0,
+        -1
+      ],
+      "heuristic_worst_total_sec": 39600,
+      "heuristic_worst_mean_min": 16.097560975609756,
+      "shifts_min": [
+        1,
+        -1,
+        -1,
+        -2,
+        1,
+        0
+      ],
+      "scenario_count": 644,
+      "worst_total_wait_sec": 38580,
+      "worst_mean_wait_min": 15.682926829268293,
+      "worst_scenarios": [
+        "r22_+15_r23_+11"
+      ],
+      "max_individual_wait_sec": 1920,
+      "equality_connections": 898,
+      "after_1920_count": 0,
+      "feasible": true,
+      "stranded": 0,
+      "eligible_departures": 37,
+      "replayed_waits": 26404,
+      "every_scenario_reconciled": true,
+      "optimal_timetable_count": 1,
+      "heuristic_excess_total_sec": 1020,
+      "heuristic_excess_mean_min": 0.41463414634146345,
+      "elapsed_sec": 0.5634535999270156
+    },
+    "historical": {
+      "heuristic_shifts_min": [
+        0,
+        2,
+        3,
+        0,
+        -2,
+        -4
+      ],
+      "heuristic_worst_total_sec": 40603,
+      "heuristic_worst_mean_min": 16.50528455284553,
+      "shifts_min": [
+        -1,
+        2,
+        3,
+        1,
+        -2,
+        -4
+      ],
+      "scenario_count": 17,
+      "worst_total_wait_sec": 39343,
+      "worst_mean_wait_min": 15.99308943089431,
+      "worst_scenarios": [
+        "day_2026-10-02"
+      ],
+      "max_individual_wait_sec": 1974,
+      "equality_connections": 1,
+      "after_1920_count": 1,
+      "feasible": true,
+      "stranded": 0,
+      "eligible_departures": 37,
+      "replayed_waits": 697,
+      "every_scenario_reconciled": true,
+      "optimal_timetable_count": 1,
+      "heuristic_excess_total_sec": 1260,
+      "heuristic_excess_mean_min": 0.5121951219512195,
+      "elapsed_sec": 0.015026599983684719
+    }
+  },
+  "elapsed_sec": 1.5151173999765888
+}

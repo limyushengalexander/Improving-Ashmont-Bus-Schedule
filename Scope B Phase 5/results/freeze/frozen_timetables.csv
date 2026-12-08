@@ -1,0 +1,7 @@
+﻿experiment,shift_1620_min,shift_1650_min,shift_1720_min,shift_1750_min,shift_1820_min,shift_1852_min
+nominal,-2,0,-2,-1,2,0
+P75,1,-2,-1,-1,0,1
+P90,1,-2,-1,3,3,1
+P95,1,-1,-1,-2,1,0
+two_sided_P05_P95,1,-1,-1,-2,1,0
+historical,-1,2,0,-2,-2,-1

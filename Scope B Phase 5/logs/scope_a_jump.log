@@ -1,0 +1,71 @@
+﻿julia.exe : ERROR: LoadError: IOError: stat("C:\\Users\\limyu"): permission denied (EACCES)
+At line:16 char:1
++ & $juliaExe --startup-file=no --compiled-modules=existing --project=$ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: LoadErro...denied (EACCES):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] checkstat
+    @ .\stat.jl:186 [inlined]
+  [3] stat(path::String)
+    @ Base.Filesystem .\stat.jl:193
+  [4] isdir
+    @ .\stat.jl:587 [inlined]
+  [5] macro expansion
+    @ .\loading.jl:676 [inlined]
+  [6] macro expansion
+    @ .\lock.jl:376 [inlined]
+  [7] env_project_file(env::String)
+    @ Base .\loading.jl:670
+  [8] base_project(project_file::String)
+    @ Base .\loading.jl:708
+  [9] workspace_manifest
+    @ .\loading.jl:886 [inlined]
+ [10] macro expansion
+    @ .\loading.jl:904 [inlined]
+ [11] macro expansion
+    @ .\lock.jl:376 [inlined]
+ [12] project_file_manifest_path(project_file::String)
+    @ Base .\loading.jl:895
+ [13] explicit_manifest_uuid_path(project_file::String, pkg::Base.PkgId)
+    @ Base .\loading.jl:1113
+ [14] manifest_uuid_path(env::String, pkg::Base.PkgId)
+    @ Base .\loading.jl:825
+ [15] locate_package_env(pkg::Base.PkgId, stopenv::String)
+    @ Base .\loading.jl:479
+ [16] macro expansion
+    @ .\lock.jl:376 [inlined]
+ [17] locate_package(pkg::Base.PkgId, stopenv::String)
+    @ Base .\loading.jl:531
+ [18] __require_prelocked(pkg::Base.PkgId, env::String)
+    @ Base .\loading.jl:2715
+ [19] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base .\loading.jl:2597
+ [20] macro expansion
+    @ .\loading.jl:2525 [inlined]
+ [21] macro expansion
+    @ .\lock.jl:376 [inlined]
+ [22] __require(into::Module, mod::Symbol)
+    @ Base .\loading.jl:2489
+ [23] require
+    @ .\loading.jl:2465 [inlined]
+ [24] eval_import_path
+    @ .\module.jl:36 [inlined]
+ [25] eval_import_path_all(at::Module, path::Expr, keyword::String)
+    @ Base .\module.jl:60
+ [26] _eval_using(to::Module, path::Expr)
+    @ Base .\module.jl:137
+ [27] top-level scope
+    @ C:\Users\limyu\OneDrive\Desktop\MIT SDM and CEE =)\Info\Course Selection\Fall Term 26_27\1 6 15.C57J\Term 
+Project\Scope B Phase 5\scope_a_copy\src\run_scope_a_reviewed.jl:7
+ [28] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [29] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [30] _start()
+    @ Base .\client.jl:577
+in expression starting at C:\Users\limyu\OneDrive\Desktop\MIT SDM and CEE =)\Info\Course Selection\Fall Term 26_27\1 6 
+15.C57J\Term Project\Scope B Phase 5\scope_a_copy\src\run_scope_a_reviewed.jl:7

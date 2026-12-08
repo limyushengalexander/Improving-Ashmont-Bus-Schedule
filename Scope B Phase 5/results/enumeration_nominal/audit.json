@@ -1,0 +1,28 @@
+{
+  "source": "Archived reference_enumeration.py run unchanged with a redirected OUT path",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "enumeration_seconds": 0.2110797999193892,
+  "optimum_total_wait_sec": 30660,
+  "optimum_mean_wait_min": 12.463414634146341,
+  "feasible_count": 71673,
+  "optimum_count": 1,
+  "selected_shifts_min": [
+    -2,
+    0,
+    -2,
+    -1,
+    2,
+    0
+  ],
+  "eligible_departures_scanned": 37,
+  "earliest_connections_verified": 41,
+  "equality_connections": 7,
+  "semantic_json_match_to_archive": true,
+  "cell_matches_to_archive": {
+    "first_departure_shift_distribution.csv": true,
+    "optimized_connections.csv": true,
+    "optimized_outgoing.csv": true,
+    "per_opportunity_changes.csv": true,
+    "recommended_departure_shifts.csv": true
+  }
+}

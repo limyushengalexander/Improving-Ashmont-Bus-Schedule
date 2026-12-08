@@ -1,0 +1,13 @@
+﻿fit,experiment,evaluation_set,scenarios,optimizer,heuristic,optimized_worst_mean_min,heuristic_worst_mean_min,heuristic_excess_mean_min,optimized_worst_total_sec,heuristic_worst_total_sec
+original,nominal,nominal,1,scope_a,original_heuristic_nominal,12.463414634,12.463414634,0.0,30660,30660
+original,P75,original_P75,132,original_P75,original_heuristic_P75,15.268292683,15.658536585,0.390243902,37560,38520
+original,P90,original_P90,256,original_P90,original_heuristic_P90,15.414634146,16.097560976,0.682926829,37920,39600
+original,P95,original_P95,342,original_P95,original_heuristic_P95,15.682926829,16.097560976,0.414634146,38580,39600
+original,two_sided_P05_P95,original_two_sided_P05_P95,594,original_two_sided_P05_P95,original_heuristic_two_sided_P05_P95,15.682926829,16.097560976,0.414634146,38580,39600
+original,historical,original_historical,11,original_historical,original_heuristic_historical,15.651626016,16.017479675,0.365853659,38503,39403
+expanded,nominal,nominal,1,scope_a,expanded_heuristic_nominal,12.463414634,12.463414634,0.0,30660,30660
+expanded,P75,expanded_P75,120,expanded_P75,expanded_heuristic_P75,15.097560976,15.634146341,0.536585366,37140,38460
+expanded,P90,expanded_P90,256,expanded_P90,expanded_heuristic_P90,15.414634146,16.097560976,0.682926829,37920,39600
+expanded,P95,expanded_P95,361,expanded_P95,expanded_heuristic_P95,15.682926829,16.097560976,0.414634146,38580,39600
+expanded,two_sided_P05_P95,expanded_two_sided_P05_P95,644,expanded_two_sided_P05_P95,expanded_heuristic_two_sided_P05_P95,15.682926829,16.097560976,0.414634146,38580,39600
+expanded,historical,expanded_historical,17,expanded_historical,expanded_heuristic_historical,15.993089431,16.505284553,0.512195122,39343,40603

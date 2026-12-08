@@ -1,0 +1,25 @@
+{
+  "replayer": "unmodified archived reference_enumeration.evaluate, all 37 departures",
+  "all_elected_worst_scenarios_reconciled": true,
+  "worst_scenarios_total_wait_sec": {
+    "nominal": {
+      "r22_+0_r23_+0": 30660
+    },
+    "P75": {
+      "r22_+2_r23_+0": 37560,
+      "r22_+2_r23_+5": 37560
+    },
+    "P90": {
+      "r22_+5_r23_+2": 37920
+    },
+    "P95": {
+      "r22_+15_r23_+11": 38580
+    },
+    "two_sided_P05_P95": {
+      "r22_+15_r23_+11": 38580
+    },
+    "historical": {
+      "day_2026-10-02": 38503
+    }
+  }
+}

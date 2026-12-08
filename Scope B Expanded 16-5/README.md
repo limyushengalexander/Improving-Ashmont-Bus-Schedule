@@ -86,16 +86,17 @@ The final week is chronologically separate. The team had already inspected Octob
 
 ## Reproduce and verify
 
+To run the optimization against the prepared inputs or check the data distributed in the current checkout, use the [repository reproduction instructions](../README.md#reproduce-the-optimization).
+
 Use Python 3.12 with PyArrow for the raw upstream extraction. The other preparation and audit steps use the Python standard library. Keep this folder alongside the original project folder and `Data Dec 6 2026`. The code reads Dataset C, the original nine dated GTFS feeds, the full LAMP Parquet and the October monthly operational export. It reuses the verified October 15 nominal opportunity mapping and checks all 41 slots each day.
 
-From this folder, regenerate upstream evidence into a new directory, then verify the saved review outputs:
+With those original bulk data sources available, run these commands from this folder to regenerate the upstream evidence and check the saved review outputs.
 
 ```powershell
 python -B upstream.py --output-dir rebuilt_evidence
 python -B prepare_expanded.py --evidence-dir rebuilt_evidence --verify
-python -B verify_expanded.py
 ```
 
-To reproduce the review tables in a new directory, replace `--verify` on the second command with `--output-dir rebuilt_inputs`. The [preparation script](prepare_expanded.py) calls the [imputation and masking code](impute.py). The [upstream extractor](upstream.py) writes source evidence and donor identities. The [independent verifier](verify_expanded.py) checks the review tables against Dataset C and the original nominal IDs. The [review manifest](review_inputs/review_manifest.json) records dates, counts and file hashes.
+To reproduce the review tables in a new directory, replace `--verify` on the second command with `--output-dir rebuilt_inputs`. The [preparation script](prepare_expanded.py) calls the [imputation and masking code](impute.py). The [upstream extractor](upstream.py) writes source evidence and donor identities. The December 7 preservation check also covers the full original Phase 5 package and its ZIP. To run it, open `Scope B Expanded 16-5` in a checkout of [revision `5287467`](https://github.com/limyushengalexander/Improving-Ashmont-Bus-Schedule/tree/52874677d625c4e599c59919e7ba8a2205772648) and run `python -B verify_expanded.py`. This checks the original file inventory as well as the review tables, Dataset C and nominal IDs. The [review manifest](review_inputs/review_manifest.json) records dates, counts and file hashes.
 
 The [independent audit](audit/verification.txt) verified 861 dated slots, 902 scenario cells including the 41 nominal zeros, 20 calibration rows and 1,448 training summary values. It also checked that all 99 protected files retained their original hashes, including the earlier complete-case files, the Phase 5 directory, its ZIP and Dataset C.

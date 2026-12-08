@@ -117,7 +117,7 @@ Executed: archive reconstruction, original enumeration/MILP reruns, primary/supp
 
 Not executed: Julia/JuMP (runtime unavailable and official download unsuccessful), Scope B, new data collection, final report/slides/video production. The November 12 interim report is copied unchanged as a historical deliverable; these newer findings do not silently rewrite it.
 
-To reproduce with Python, install the versions in `requirements-python.txt`, then run:
+For a current checkout, prepare the run directory using the [repository instructions](../../../README.md#reproduce-the-optimization). The commands below describe the original Scope A package layout. Install the versions in `requirements-python.txt` in that environment before running them.
 
 ```bash
 python model/src/reference_enumeration.py

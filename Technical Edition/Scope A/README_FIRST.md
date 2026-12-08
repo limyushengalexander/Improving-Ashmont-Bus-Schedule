@@ -1,5 +1,5 @@
 # MBTA Ashmont — validated Scope A experiments and complete source collection
-This technical edition describes the [November 22 Scope A archive](https://github.com/limyushengalexander/Improving-Ashmont-Bus-Schedule/tree/b347a10406e58b67104419d84445974608edb166/MBTA_All_In_One_Validated_ScopeA_2026-11-22). File inventories, run instructions and project status below refer to that archive.
+This guide describes the [November 22 Scope A archive](https://github.com/limyushengalexander/Improving-Ashmont-Bus-Schedule/tree/b347a10406e58b67104419d84445974608edb166/MBTA_All_In_One_Validated_ScopeA_2026-11-22). The inventories, checks and project status below refer to that snapshot. For a run from the current checkout, start with the [repository instructions](../../README.md#reproduce-the-optimization).
 
 **Latest working release: November 22, 2026**
 

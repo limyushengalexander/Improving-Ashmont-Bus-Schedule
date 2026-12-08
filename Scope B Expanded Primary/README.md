@@ -51,20 +51,9 @@ Dataset C combines monthly operational estimates with qualified LAMP fallbacks w
 
 ## Reproducibility
 
-Keep the project directories together. Commands below use paths relative to this directory. The input and timetable freeze commands verify existing files byte for byte when the corresponding freeze is present.
+For a fresh Julia run or a check of the published inputs and results, use the [repository reproduction instructions](../README.md#reproduce-the-optimization). Compare the objective and selected departure shifts with the table above. Solver times and the raw choice between tied timetables can vary.
 
-```powershell
-python -B freeze_inputs.py
-python -B phase5/verify_and_freeze.py
-```
-
-The primary code uses Julia/JuMP and HiGHS. The independent finite search uses Python and NumPy. To rerun the Julia models, use the supplied launcher with a **new** output directory and a Julia environment with the versions in [Project.toml](phase5/Project.toml).
-
-```powershell
-./phase5/run_julia.ps1 -JuliaExe julia -JuliaProject ./phase5 -OutputDirectory ./repeat-julia
-```
-
-For a full independent replication, copy this package into a separate project copy, retain its frozen inputs and start with empty Phase 5 output directories in that copy. Run `phase5/run_julia.ps1`, `python -B phase5/enumerate_phase5.py` and then `python -B phase5/replay_phase5.py`. Run the timetable verification before opening the test evaluation. Solver durations, raw choices among exact ties and evidence hashes can vary between independent executions. Compare exact objectives, all optimal shifts, and the shifts selected by the tie rule.
+For the original end-to-end audit, use a checkout of [revision `5287467`](https://github.com/limyushengalexander/Improving-Ashmont-Bus-Schedule/tree/52874677d625c4e599c59919e7ba8a2205772648). From its `Scope B Expanded Primary` directory, `python -B freeze_inputs.py` checks the inputs and `python -B phase5/verify_and_freeze.py` checks the solver evidence against the December 7 manifest. That revision contains the exact files used by those checks. Its [archived instructions](https://github.com/limyushengalexander/Improving-Ashmont-Bus-Schedule/blob/52874677d625c4e599c59919e7ba8a2205772648/Scope%20B%20Expanded%20Primary/README.md#reproducibility) also describe rerunning the independent enumeration and earliest-connection replay in a separate working copy.
 
 ## Future work
 
@@ -72,4 +61,4 @@ For a full independent replication, copy this package into a separate project co
 
 Other future work includes the six supplementary imputation-sensitivity optimizations, alternative October 7 vehicle interpretations, a combined route-level and historical Approach C, and timetable cross-validation.
 
-The [original Phase 5 experiment record](../Scope%20B%20Phase%205/experiment_protocol.md) documents the design decisions, verification procedure and provenance of the earlier runs.
+The [ten-day Phase 5 experiment protocol](../Technical%20Edition/Scope%20B%20Phase%205/experiment_protocol.md) describes the earlier design, tie-breaking rule and verification procedure.

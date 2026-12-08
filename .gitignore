@@ -5,5 +5,16 @@
 /.phase7-slide-build/
 /.phase7-video-build/
 /Phase 7/.report_work/
+# Class deliverables and the local Excel copy of the validation tables
+/Phase 7/10-page report/Ashmont_Supporting_Appendices.pdf
+/Phase 7/10-page report/Ashmont_Technical_Report_10_Pages.docx
+/Phase 7/10-page report/Ashmont_Technical_Report_10_Pages.pdf
+/Phase 7/presentation/Ashmont_Transfer_Planning.pptx
+/Phase 7/report/Ashmont_Technical_Report.docx
+/Phase 7/report/Ashmont_Technical_Report.pdf
+/Phase 7/video/Ashmont_Recording_Visuals.mp4
+/Phase 7/video/README.md
+/Phase 7/video/Recording_Script.md
+/Data Dec 6 2026/Scope_B_Validation_Tables.xlsx
 __pycache__/
 ~$*

@@ -16,17 +16,7 @@ Scope A established the benchmark by choosing the six departure times under the 
 | 4. Mathematical formulation and robust counterpart | For each scenario set, chose one Route 215 timetable to minimize the largest scenario-average wait across the 41 transfers. The model allows time to walk and board, preserves vehicle assignments, and limits changes to the gaps between departures. |
 | 5. Implementation, optimization and verification | Solved the models in Julia/JuMP, checked the answers independently against all 71,673 feasible timetables, and froze the verified departure times before testing. |
 | 6. Common performance evaluation | Compared fixed timetables under the same delay scenarios. We reported the four complete test days separately from the full five-day test week, which includes one estimated value for a missing arrival. |
-| 7. Interpretation and final deliverables | Explained which transfers gained or lost time and what the results mean for timetable planning. The [ten-page report](Phase%207/10-page%20report/Ashmont_Technical_Report_10_Pages.pdf), presentation and video materials communicate those findings. |
-
-## Phase 7 deliverables
-
-| Deliverable | Files |
-|---|---|
-| Technical report | [PDF](Phase%207/report/Ashmont_Technical_Report.pdf) · [Editable Word document](Phase%207/report/Ashmont_Technical_Report.docx) |
-| Ten-minute presentation | [PowerPoint with speaker notes](Phase%207/presentation/Ashmont_Transfer_Planning.pptx) |
-| Five-minute video | [Team recording page](Phase%207/video/README.md) · [Timed three-speaker script](Phase%207/video/Recording_Script.md) · [Silent slide sequence for recording](Phase%207/video/Ashmont_Recording_Visuals.mp4) |
-
-The recording page is the stable link on page one of the report. The team will add the version with their own voices there after recording.
+| 7. Interpretation and final deliverables | Used the [individual transfer results](Scope%20B%20Expanded%20Primary/phase6/tables/heldout_connections.csv) to explain which connections improved, which waits grew longer, and what those trade-offs mean for timetable planning. |
 
 ## Findings
 

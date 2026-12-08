@@ -2,6 +2,20 @@
 
 Can small changes to six Route 215 departures from Ashmont toward Quincy Center reduce waiting for riders arriving on Routes 22 and 23? The project compares the published timetable, a deterministic schedule, and robust schedules designed around route-wide delays or historical trip-by-trip delays.
 
+## The seven project phases
+
+Scope A established the benchmark by choosing the six departure times under the assumption that every bus runs on schedule. The seven phases below describe how Scope B used October arrival estimates to design and test timetables for days when buses arrive early or late.
+
+| Phase | What we did |
+|---|---|
+| 1. Data collection, preparation and validation | Matched October operations records to 861 scheduled arrivals at Ashmont. We retained 831 monthly arrival estimates and 22 additional MBTA LAMP estimates, and flagged the eight arrivals still missing. |
+| 2. Training and testing dataset preparation | First split the 14 days with complete records into 10 training days and four test days. Then expanded the study to 16 training days and five test days, marking each value estimated to fill a gap. |
+| 3. Uncertainty-set design | Used training data to define two kinds of delay scenarios. In Approach A, all arrivals on a route share one delay. In Approach B, each of the 41 arrivals keeps its own delay from a historical training day. Both include an all-on-time case. |
+| 4. Mathematical formulation and robust counterpart | For each scenario set, chose one Route 215 timetable to minimize the largest scenario-average wait across the 41 transfers. The model allows time to walk and board, preserves vehicle assignments, and limits changes to the gaps between departures. |
+| 5. Implementation, optimization and verification | Solved the models in Julia/JuMP, checked the answers independently against all 71,673 feasible timetables, and froze the verified departure times before testing. |
+| 6. Common performance evaluation | Compared fixed timetables under the same delay scenarios. We reported the four complete test days separately from the full five-day test week, which includes one estimated value for a missing arrival. |
+| 7. Interpretation and final deliverables | Explained which transfers gained or lost time and what the results mean for timetable planning. The [ten-page report](Phase%207/10-page%20report/Ashmont_Technical_Report_10_Pages.pdf), presentation and video materials communicate those findings. |
+
 ## Phase 7 deliverables
 
 | Deliverable | Files |

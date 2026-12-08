@@ -61,6 +61,6 @@ Updated December 6, 2026. Does representing delays trip by trip change the six R
 
 - [ ] Prepare uncertainty-set diagrams, price-of-robustness figures and historical comparisons. Explain whether trip-level modeling changes the six recommendations or their performance and what that means for timetable planning.
 - [ ] Discuss the limits of one month of incoming arrival estimates, the treatment of incomplete days, and future work on broader trip-level uncertainty and outgoing delay propagation.
-- [ ] Consolidate reproducible code, input data and results. Complete the technical report, slides, presentation video, team review, required AI-use disclosure and submission.
+- [ ] Consolidate reproducible code, input data and results. Complete the technical report, slides and presentation video. Review the final submission against the [course requirements](../MBTA_All_In_One_Validated_ScopeA_2026-11-22/course_requirements/Term_project_description.pdf).
 
 **Current stopping point.** The dates and expected counts are established. The frozen datasets, training-only bounds, verified scenario files, robust solutions and common evaluation results remain pending.

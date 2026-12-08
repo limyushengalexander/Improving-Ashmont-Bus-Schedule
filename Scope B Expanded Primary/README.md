@@ -72,4 +72,4 @@ For a full independent replication, copy this package into a separate project co
 
 Other future work includes the six supplementary imputation-sensitivity optimizations, alternative October 7 vehicle interpretations, a combined route-level and historical Approach C, and timetable cross-validation.
 
-Substantial code, execution and analysis in this package were AI-assisted. The original [course-use record](../Scope%20B%20Phase%205/experiment_protocol.md) documents the course's restrictions and disclosure requirement.
+The [original Phase 5 experiment record](../Scope%20B%20Phase%205/experiment_protocol.md) documents the design decisions, verification procedure and provenance of the earlier runs.

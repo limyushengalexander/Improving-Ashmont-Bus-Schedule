@@ -2,6 +2,8 @@
 
 Can small changes to six Route 215 departures from Ashmont toward Quincy Center reduce waiting for riders arriving on Routes 22 and 23? The project compares the published timetable, a deterministic schedule, and robust schedules designed around route-wide delays or historical trip-by-trip delays.
 
+The [technical edition](Technical%20Edition/README.md) collects the revised validation memo, experiment notes and source files. The reproduction instructions below use the verified experiment snapshots.
+
 ## The seven project phases
 
 Scope A established the benchmark by choosing the six departure times under the assumption that every bus runs on schedule. The seven phases below describe how Scope B used October arrival estimates to design and test timetables for days when buses arrive early or late.

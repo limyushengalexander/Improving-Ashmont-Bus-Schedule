@@ -4,6 +4,7 @@
 "/Scope B Expanded 16-5/**" -text
 "/Scope B Expanded Primary/**" -text
 "/Data Dec 6 2026/**" -text
+"/Technical Edition/**" -text
 *.zip binary
 *.parquet binary
 *.xlsx binary
